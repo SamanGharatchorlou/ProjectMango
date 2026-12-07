@@ -169,10 +169,6 @@ Entity CreateEnemy(const ECS::EntityMetaData& emd)
 	Collider& collider = GetComponentRef(Collider, entity);
 	collider.SetFlag(Collider::IsEnemy);
 
-	// AIController
-	AIController& ai = AddComponent(AIController, entity);
-	ai.isDisabled = false;
-
 	// BehaviourState
 	BehaviourState& state = AddComponent(BehaviourState, entity);
 	state.Init();

@@ -26,12 +26,12 @@ void Camera::setViewport(VectorF viewport)
 
 void Camera::Update(float dt)
 {
-	if(!ecs->IsAlive(targetEntity))
-		return;
+	//if(!ecs->IsAlive(targetEntity))
+	//	return;
 
-	const ECS::Transform* transform = GetComponent(Transform, targetEntity);
-	if(!transform)
-		return;
+	//const ECS::Transform* transform = GetComponent(Transform, targetEntity);
+	//if(!transform)
+	//	return;
 
 	//const ECS::Biome& biome = ECS::Biome::GetActive();
 	//

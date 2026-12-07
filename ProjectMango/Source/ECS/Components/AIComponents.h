@@ -5,26 +5,6 @@
 // todo: rename file
 namespace ECS
 {
-	struct AIController
-	{
-		COMPONENT_TYPE(AIController)
-
-		// cant move or attack
-		bool isDisabled = false;
-	};
-
-	struct Pathing
-	{
-		COMPONENT_TYPE(Pathing)
-
-		// the incremental next position to move to: pos + speed
-		// probably set by the AIController
-		//VectorF currentLocation;
-		VectorF targetLocation;
-
-		bool hasValidPath = false;
-	};
-
 	struct AIIntent
 	{
 		COMPONENT_TYPE(AIIntent)

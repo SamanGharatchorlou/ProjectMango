@@ -32,17 +32,6 @@ namespace ECS
 				}
 			}
 
-			bool can_attack = true;
-			bool can_move = true;
-			if(AIController* ai = GetComponent(AIController, entity))
-			{
-				if(ai->isDisabled)
-				{
-					can_attack = false;
-					can_move = false;
-				}
-			}
-
 			Action::Enum& next_state = state.next;
 			next_state = intent.wantsToBeInactive ? Action::Inactive : Action::Idle;
 			
@@ -60,16 +49,16 @@ namespace ECS
 			}
 
 			// attack
-			if(intent.wantsToAttack && can_attack)
+			if(intent.wantsToAttack)
 			{
 				next_state = Action::AttackWindUp;
 			}
-			else if(intent.wantsToDebuff && can_attack)
+			else if(intent.wantsToDebuff)
 			{
 				next_state = Action::Debuff;
 			}
 			// move
-			else if(intent.wantsToMove && can_move)
+			else if(intent.wantsToMove)
 			{
 				next_state = Action::Run;
 			}

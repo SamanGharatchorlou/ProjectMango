@@ -4,16 +4,13 @@
 #include "Game/Initialiser.h"
 #include "ECS/Components/IncludeComponents.h"
 #include "ECS/EntityCoordinator.h"
-#include "ECS/EntSystems/AIControllerSystem.h"
 #include "ECS/EntSystems/BehaviourSystem.h"
 #include "ECS/EntSystems/AnimationSystem.h"
 #include "ECS/EntSystems/CollisionSystem.h"
-#include "ECS/EntSystems/PathingSystem.h"
 #include "ECS/EntSystems/CardSystem.h"
 #include "ECS/EntSystems/PhysicsSystem.h"
 #include "ECS/EntSystems/SpawnSystem.h"
 #include "ECS/EntSystems/StateResolutionSystem.h"
-#include "ECS/EntSystems/PlayerControllerSystem.h"
 #include "ECS/EntSystems/EntityStateSystem.h"
 #include "ECS/EntSystems/RenderSystem.h"
 #include "ECS/EntSystems/TileMapSystem.h"
@@ -70,12 +67,6 @@ void ECS::RegisterAllSystems()
 	Signature turnActionSignature = ArcheBit(TurnState);
 	ecs->RegisterAndSystem<TurnActionSystem>(turnActionSignature); 
 
-	// Player Controller
-	Signature playerInputSignature = ArcheBit(PlayerController);
-	ecs->RegisterAndSystem<PlayerControllerSystem>(playerInputSignature);
-
-
-
 
 	// --------- gameplay-logic systems ---------
 
@@ -113,10 +104,6 @@ void ECS::RegisterAllSystems()
 	// Behaviour
 	Signature BehaviourSignature = ArcheBit(BehaviourMap) | ArcheBit(EntityState) | ArcheBit(BehaviourState);
 	ecs->RegisterAndSystem<BehaviourSystem>(BehaviourSignature);
-
-	// Pathing
-	Signature PathingSignature = ArcheBit(Pathing) | ArcheBit(AIController) | ArcheBit(EntityState);
-	ecs->RegisterAndSystem<PathingSystem>(PathingSignature);
 
 	
 	// --------- physics systems ---------

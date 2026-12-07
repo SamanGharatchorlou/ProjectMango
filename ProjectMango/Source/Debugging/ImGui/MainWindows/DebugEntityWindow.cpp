@@ -206,8 +206,6 @@ namespace DebugMenu
             DoComponentDropdown(Physics);
             DoComponentDropdown(Sprite);
             DoComponentDropdown(Transform);
-            DoComponentDropdown(Pathing);
-            DoComponentDropdown(AIController);
             DoComponentDropdown(Health);
             DoComponentDropdown(Biome);
             DoComponentDropdown(UIButton);

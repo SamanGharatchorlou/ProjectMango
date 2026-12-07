@@ -28,8 +28,6 @@ namespace DebugMenu
 	u32 DoAnimatorDebugMenu(ECS::Entity& entity);
 	u32 DoColliderDebugMenu(ECS::Entity& entity);
 	u32 DoPlayerControllerDebugMenu(ECS::Entity& entity);
-	u32 DoPathingDebugMenu(ECS::Entity& entity);
-	u32 DoAIControllerDebugMenu(ECS::Entity& entity);
 	u32 DoHealthDebugMenu(ECS::Entity& entity);
 	u32 DoBiomeDebugMenu(ECS::Entity& entity);
 	u32 DoUIButtonDebugMenu(ECS::Entity& entity);

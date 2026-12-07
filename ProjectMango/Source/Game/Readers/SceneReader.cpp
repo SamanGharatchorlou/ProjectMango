@@ -313,7 +313,7 @@ namespace Scene
 			biome.size = VectorI(level_px_width, level_px_height).toFloat() * level_to_window;
 
 			//params.level = &level;
-			params.levelSize = VectorF(level_width, level_height);
+			params.levelSize = VectorI(level_width, level_height).toFloat();
 
 			Value& layers = levels[i]["layerInstances"];
 			for (SizeType i = 0; i < layers.Size(); i++)

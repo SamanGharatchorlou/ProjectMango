@@ -129,6 +129,7 @@ void PlayerTurn::Update(ECS::TurnState& turn)
 	{
 		bool did_execute = ExecuteAction(*action_request, turn);
 
+		// todo: trigger this any time the player does it, not just on their turn
 		if(!did_execute && Faction::GetPlayer() == entity)
 		{
 			Jiggler& jiggle = AddComponent(Jiggler, action_request->target);

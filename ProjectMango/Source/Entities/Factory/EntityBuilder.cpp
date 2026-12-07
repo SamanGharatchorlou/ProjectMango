@@ -96,9 +96,7 @@ Entity CreateMonster(const ECS::EntityMetaData& emd)
 {
 	Entity entity = CreateActor(emd, nullptr);
 
-	AIController& ai = AddComponent(AIController, entity);
 	AddComponent(AIIntent, entity);
-	AddComponent(Pathing, entity);
 
 	Collider& collider = GetComponentRef(Collider, entity);
 	collider.Init();

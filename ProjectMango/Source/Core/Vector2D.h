@@ -24,7 +24,7 @@ public:
 
 	inline Vector2D<T> normalise() const;
 	inline T lengthSquared() const { return (x * x) + (y * y); }
-	inline T length() const { return std::sqrt((x * x) + (y * y)); }
+	inline T length() const { return (T)std::sqrt((x * x) + (y * y)); }
 	inline T area() const { return x * y; }
 	inline T dot(Vector2D<T> vector) const { return(x * vector.x + y * vector.y); }
 

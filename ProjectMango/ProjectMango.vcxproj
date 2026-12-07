@@ -164,7 +164,6 @@
     <ClCompile Include="Source\ECS\Components\SpacialComponents.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\CardSystem.cpp" />
     <ClCompile Include="Source\Entities\Enemies\AIStrategies.cpp" />
-    <ClCompile Include="Source\Entities\Enemies\AIStrategyCardPlayer.cpp" />
     <ClCompile Include="Source\Entities\Enemies\EnemyTurn.cpp" />
     <ClCompile Include="Source\Entities\Factory\ComponentAssembler.cpp" />
     <ClCompile Include="Source\Entities\Factory\EnemyBuilder.cpp" />
@@ -226,14 +225,11 @@
     <ClCompile Include="Source\ECS\Components\ComponentsSetup.cpp" />
     <ClCompile Include="Source\ECS\EntityCoordinator.cpp" />
     <ClCompile Include="Source\ECS\EntityManager.cpp" />
-    <ClCompile Include="Source\ECS\EntSystems\AIControllerSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\AnimationSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\CollisionSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\ComponentUpdateSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\HealthSystem.cpp" />
-    <ClCompile Include="Source\ECS\EntSystems\PathingSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\PhysicsSystem.cpp" />
-    <ClCompile Include="Source\ECS\EntSystems\PlayerControllerSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\RenderSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\TileMapSystem.cpp" />
     <ClCompile Include="Source\ECS\EntSystems\TransformSystem.cpp" />
@@ -298,7 +294,6 @@
     <ClInclude Include="Source\ECS\Components\SpacialComponents.h" />
     <ClInclude Include="Source\ECS\EntSystems\CardSystem.h" />
     <ClInclude Include="Source\Entities\Enemies\AIStrategies.h" />
-    <ClInclude Include="Source\Entities\Enemies\AIStrategyCardPlayer.h" />
     <ClInclude Include="Source\Entities\Enemies\EnemyTurn.h" />
     <ClInclude Include="Source\Entities\Factory\ComponentAssembler.h" />
     <ClInclude Include="Source\Entities\Factory\EnemyBuilder.h" />
@@ -371,14 +366,11 @@
     <ClInclude Include="Source\ECS\EntityCommon.h" />
     <ClInclude Include="Source\ECS\EntityCoordinator.h" />
     <ClInclude Include="Source\ECS\EntityManager.h" />
-    <ClInclude Include="Source\ECS\EntSystems\AIControllerSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\AnimationSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\CollisionSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\ComponentUpdateSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\HealthSystem.h" />
-    <ClInclude Include="Source\ECS\EntSystems\PathingSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\PhysicsSystem.h" />
-    <ClInclude Include="Source\ECS\EntSystems\PlayerControllerSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\RenderSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\TileMapSystem.h" />
     <ClInclude Include="Source\ECS\EntSystems\TransformSystem.h" />
